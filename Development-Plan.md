@@ -1,4 +1,3 @@
-# Development Plan
 Starts from 8th of April 2024
 |Week|Major Work|Milestone|
 |---|---|---|
