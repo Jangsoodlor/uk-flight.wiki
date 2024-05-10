@@ -1,10 +1,6 @@
-Welcome to the uk-flight wiki!
-# Development Plan
-Starts from 8th of April 2024
-|Week|Major Work|Milestone|
-|---|---|---|
-|1|Get Project Approval, add the approved dataset and starter python file and think about the basic designs and design patterns|Dataset approved with some comments, added starter files and the program will use MVC|
-|2|Configure the repo to meet the requirement|Repository configured|
-|3|Implement some data manipulation methods for the graphs that got approved|Implemented Pie chart and Bar Graph|
-|4|Implement the remaining graph-related methods and ensure that everything runs smoothly in the preview|Implemented All features except Data Storytelling and Flight route finder.|
-|5|Finish remaining features, upload the UML Diagram and screenshots, and fix the remaining bugs.
+# Welcome to the uk-flight wiki!
+## Important links
+* [Project Proposal](https://docs.google.com/document/d/1QlqTjomPm1xXTJekI6Y5g-Xd2_wno9aJruF_hKrIFtU/edit#heading=h.s7vi53uqxnxi)
+* [Development Plan](https://github.com/Jangsoodlor/uk-flight/wiki/Development-Plan)
+* [UML Diagrams](https://github.com/Jangsoodlor/uk-flight/wiki/UML-Diagrams)
+* [How to Install](https://github.com/Jangsoodlor/uk-flight/wiki/Installation-Guide)
