@@ -34,7 +34,7 @@ If you haven't changed your working directory to `uk-flight` yet, please do so b
    More information regarding virtual environment activation can be found [here](https://docs.python.org/3/library/venv.html#how-venvs-work)
 
 ## 3. Installing dependencies
-If you haven't changed your working directory to `uk-flight` yet, please do so by `cd uk-flight`
+If you haven't changed your working directory to `uk-flight` yet, please do so by `cd uk-flight`.<br>
 You must install all the required dependencies by running the following command for the program to work.
 ```
 pip install -r requirements.txt
