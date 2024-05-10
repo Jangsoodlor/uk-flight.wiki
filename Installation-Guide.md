@@ -21,7 +21,7 @@ If you haven't changed your working directory to `uk-flight` yet, please do so b
    ```
    You could replace `env` with any name you prefer.
 
-2. Activate the virtual environment
+2. Activate the virtual environment<br>
    On Windows:
    ```
    .\env\Scripts\activate
