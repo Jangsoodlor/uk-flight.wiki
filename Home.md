@@ -4,3 +4,5 @@
 * [Development Plan](https://github.com/Jangsoodlor/uk-flight/wiki/Development-Plan)
 * [UML Diagrams](https://github.com/Jangsoodlor/uk-flight/wiki/UML-Diagrams)
 * [How to Install](https://github.com/Jangsoodlor/uk-flight/wiki/Installation-Guide)
+## Others
+* [Implementation of the Pathfinding Algorithm](https://drive.google.com/file/d/1b74fq7jC-0IvGkoo-FyWafdXnCtln8lb/view?usp=sharing)
