@@ -1,7 +1,7 @@
 # PLEASE FOLLOW THE STEPS BELOW IN ORDER.
 
 ## 0. Requirements
-This program was developed on Python 3.11. So I recommend having Python version 3.11 or newer installed on your computer. The program itself uses about 200 MB of RAM when running.
+This program was developed on Python 3.11. Therefore, having Python version 3.11 or newer installed on your computer is recommended. The program itself uses about 200 MB of RAM when running.
 
 ## 1. Preparation
 1. Clone this repository, or download it as a zip file and extract it. The dataset is already included in the `./data` directory.
